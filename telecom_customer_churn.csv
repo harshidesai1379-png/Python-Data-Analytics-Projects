@@ -1,0 +1,101 @@
+customer_id,customer_name,city,tenure_months,phone_service,internet_service,contract,payment_method,monthly_charges,support_tickets,churn
+C1001,Anita,Delhi,22,Yes,Fiber optic,One year,Electronic check,77.38,1,No
+C1002,Meera,Delhi,57,Yes,Fiber optic,Two year,Bank transfer,71.83,2,No
+C1003,Anita,Hyderabad,28,Yes,No,One year,Electronic check,58.46,0,No
+C1004,Meera,Pune,44,Yes,Fiber optic,Month-to-month,Bank transfer,83.34,4,No
+C1005,Karan,Pune,34,Yes,DSL,One year,Bank transfer,106.61,1,No
+C1006,Amit,,52,No,Fiber optic,Month-to-month,Mailed check,74.68,4,Yes
+C1007,Neha,Delhi,25,Yes,No,Two year,Bank transfer,44.47,0,No
+C1008,Rahul,Pune,7,Yes,DSL,Month-to-month,Electronic check,105.99,0,No
+C1009,Priya,Delhi,22,Yes,Fiber optic,Month-to-month,Electronic check,91.89,3,Yes
+C1010,Karan,Hyderabad,46,Yes,No,Month-to-month,Mailed check,27.73,1,No
+C1011,Amit,Bengaluru,45,Yes,Fiber optic,Month-to-month,Electronic check,83.76,3,Yes
+C1012,Anita,Mumbai,71,Yes,DSL,Two year,Credit card,95.49,3,Yes
+C1013,Anita,Delhi,18,Yes,Fiber optic,One year,Electronic check,,1,Yes
+C1014,Rahul,Mumbai,31,Yes,Fiber optic,One year,Electronic check,61.1,1,No
+C1015,Rohit,Bengaluru,69,Yes,Fiber optic,Month-to-month,Credit card,69.03,0,No
+C1016,Amit,Bengaluru,9,Yes,Fiber optic,Month-to-month,Credit card,98.38,1,Yes
+C1017,Amit,Bengaluru,51,No,Fiber optic,Month-to-month,Mailed check,84.52,2,No
+C1018,Rahul,Mumbai,69,Yes,Fiber optic,One year,Bank transfer,41.29,0,Yes
+C1019,Amit,Hyderabad,67,Yes,Fiber optic,One year,Bank transfer,65.68,4,No
+C1020,Karan,Mumbai,49,Yes,Fiber optic,One year,Credit card,99.22,4,No
+C1021,Amit,Bengaluru,65,Yes,No,Month-to-month,Bank transfer,21.91,0,No
+C1022,Rohit,Hyderabad,15,Yes,Fiber optic,Month-to-month,Credit card,72.16,0,No
+C1023,Neha,Bengaluru,55,Yes,No,Month-to-month,Bank transfer,61.65,2,No
+C1024,Amit,Hyderabad,49,Yes,DSL,Month-to-month,Mailed check,54.21,3,Yes
+C1025,Meera,,37,Yes,DSL,One year,Bank transfer,84.88,1,No
+C1026,Anita,Bengaluru,72,Yes,Fiber optic,Two year,Credit card,45.2,0,No
+C1027,Priya,Bengaluru,61,No,DSL,One year,Credit card,104.8,2,No
+C1028,Karan,Pune,16,Yes,Fiber optic,Month-to-month,Mailed check,100.5,1,No
+C1029,Neha,Hyderabad,71,No,DSL,One year,Electronic check,100.09,3,No
+C1030,Rahul,Hyderabad,62,Yes,Fiber optic,Month-to-month,Credit card,81.77,4,No
+C1031,Rohit,Mumbai,27,Yes,Fiber optic,Month-to-month,Electronic check,77.24,4,Yes
+C1032,Priya,Hyderabad,51,Yes,Fiber optic,One year,Electronic check,64.7,0,No
+C1033,Rahul,Hyderabad,57,Yes,Fiber optic,Month-to-month,Mailed check,48.04,2,Yes
+C1034,Amit,Mumbai,16,Yes,Fiber optic,One year,Credit card,81.36,3,No
+C1035,Priya,Mumbai,19,Yes,Fiber optic,One year,Electronic check,64.79,1,No
+C1036,Priya,Delhi,14,Yes,DSL,One year,Bank transfer,99.15,1,No
+C1037,Rahul,Mumbai,34,No,No,One year,Electronic check,30.12,4,No
+C1038,Rohit,Pune,69,Yes,Fiber optic,Two year,Credit card,43.29,4,No
+C1039,Anita,Mumbai,29,Yes,DSL,Two year,Bank transfer,93.08,0,No
+C1040,Rahul,Bengaluru,25,Yes,DSL,Month-to-month,Electronic check,108.43,1,No
+C1041,Karan,Pune,67,Yes,DSL,Two year,Mailed check,64.55,0,No
+C1042,Karan,Bengaluru,32,Yes,Fiber optic,Month-to-month,Bank transfer,109.67,2,No
+C1043,Amit,Pune,5,Yes,Fiber optic,Month-to-month,Mailed check,97.49,0,No
+C1044,Anita,Pune,48,Yes,No,Two year,Mailed check,79.91,4,No
+C1045,Rohit,Mumbai,56,Yes,DSL,Two year,Mailed check,77.16,2,No
+C1046,Amit,Delhi,32,Yes,DSL,One year,Bank transfer,70.53,0,No
+C1047,Neha,Pune,69,No,Fiber optic,One year,Electronic check,90.38,4,Yes
+C1048,Priya,Pune,1,No,DSL,Month-to-month,Bank transfer,93.74,1,No
+C1049,Meera,Hyderabad,63,Yes,DSL,Month-to-month,Bank transfer,,4,Yes
+C1050,Rahul,Bengaluru,19,Yes,DSL,One year,Credit card,101.21,4,Yes
+C1051,Anita,Pune,58,Yes,Fiber optic,Two year,Credit card,98.65,2,No
+C1052,Neha,Bengaluru,35,Yes,Fiber optic,Month-to-month,Bank transfer,114.41,1,No
+C1053,Meera,Hyderabad,47,Yes,Fiber optic,One year,Bank transfer,42.15,4,No
+C1054,Karan,Pune,55,No,DSL,Month-to-month,Mailed check,30.86,2,No
+C1055,Anita,Hyderabad,65,Yes,Fiber optic,One year,Credit card,60.36,0,No
+C1056,Amit,Mumbai,44,Yes,Fiber optic,Month-to-month,Electronic check,40.54,4,Yes
+C1057,Anita,Hyderabad,46,Yes,DSL,Month-to-month,Bank transfer,74.79,1,Yes
+C1058,Karan,Delhi,31,Yes,Fiber optic,Month-to-month,Mailed check,55.82,3,Yes
+C1059,Rohit,Pune,4,Yes,Fiber optic,One year,Mailed check,110.17,0,No
+C1060,Anita,Pune,14,Yes,Fiber optic,Month-to-month,Credit card,47.69,4,Yes
+C1061,Amit,Hyderabad,9,Yes,DSL,One year,Bank transfer,91.83,4,No
+C1062,Neha,Bengaluru,57,Yes,DSL,Month-to-month,Credit card,34.84,2,Yes
+C1063,Neha,Hyderabad,8,Yes,Fiber optic,One year,Bank transfer,115.09,2,Yes
+C1064,Amit,,14,Yes,DSL,Month-to-month,Credit card,59.11,3,Yes
+C1065,Neha,Hyderabad,17,Yes,No,One year,Bank transfer,39.29,2,No
+C1066,Rohit,Delhi,53,Yes,DSL,Month-to-month,Bank transfer,55.69,0,No
+C1067,Priya,Hyderabad,23,Yes,Fiber optic,One year,Electronic check,96.4,1,No
+C1068,Rohit,Pune,36,No,DSL,One year,Credit card,99.25,4,No
+C1069,Rohit,Delhi,50,Yes,No,Month-to-month,Electronic check,70.56,3,No
+C1070,Rahul,Mumbai,40,Yes,DSL,One year,Bank transfer,41.26,2,No
+C1071,Rahul,Pune,35,Yes,Fiber optic,One year,Electronic check,69.91,0,No
+C1072,Rohit,Delhi,28,Yes,DSL,Two year,Credit card,68.96,2,No
+C1073,Priya,Delhi,68,Yes,Fiber optic,Month-to-month,Mailed check,61.83,4,Yes
+C1074,Neha,Pune,15,No,No,Month-to-month,Credit card,91.75,2,No
+C1075,Neha,Mumbai,58,Yes,Fiber optic,Two year,Mailed check,96.57,0,No
+C1076,Neha,Hyderabad,13,Yes,No,Two year,Bank transfer,73.12,1,No
+C1077,Meera,Mumbai,35,No,Fiber optic,One year,Electronic check,59.86,0,No
+C1078,Anita,Mumbai,47,Yes,Fiber optic,Month-to-month,Electronic check,82.47,4,No
+C1079,Amit,Mumbai,21,Yes,DSL,One year,Credit card,48.6,0,No
+C1080,Neha,Pune,20,Yes,DSL,Month-to-month,Electronic check,55.79,3,No
+C1081,Rahul,Hyderabad,13,Yes,Fiber optic,Month-to-month,Mailed check,102.12,0,No
+C1082,Rahul,Mumbai,2,Yes,Fiber optic,One year,Bank transfer,59.98,2,No
+C1083,Anita,Bengaluru,19,Yes,Fiber optic,Two year,Mailed check,94.6,4,No
+C1084,Anita,Delhi,14,Yes,DSL,Month-to-month,Electronic check,49.32,0,No
+C1085,Anita,Pune,47,Yes,No,One year,Bank transfer,80.46,3,Yes
+C1086,Rahul,Pune,67,Yes,Fiber optic,Two year,Bank transfer,52.81,3,Yes
+C1087,Rohit,Pune,2,Yes,Fiber optic,Month-to-month,Electronic check,110.7,0,No
+C1088,Amit,Mumbai,52,No,Fiber optic,Month-to-month,Mailed check,44.15,3,No
+C1089,Rahul,Bengaluru,30,Yes,Fiber optic,One year,Electronic check,57.07,0,Yes
+C1090,Meera,Pune,42,Yes,Fiber optic,Month-to-month,Mailed check,92.57,4,No
+C1091,Rahul,Delhi,70,Yes,DSL,One year,Electronic check,58.74,3,No
+C1092,Rahul,Mumbai,29,No,Fiber optic,Month-to-month,Electronic check,53.04,2,Yes
+C1093,Rahul,Hyderabad,9,Yes,DSL,One year,Mailed check,42.01,0,Yes
+C1094,Rahul,Pune,59,Yes,Fiber optic,One year,Credit card,81.84,1,No
+C1095,Anita,Hyderabad,65,Yes,DSL,Month-to-month,Mailed check,54.61,1,No
+C1096,Karan,Delhi,19,Yes,DSL,Month-to-month,Bank transfer,102.24,3,No
+C1097,Karan,Pune,42,Yes,Fiber optic,Month-to-month,Bank transfer,99.75,2,No
+C1098,Rohit,Delhi,46,Yes,Fiber optic,One year,Credit card,79.19,0,No
+C1099,Anita,Pune,10,Yes,No,Month-to-month,Electronic check,69.15,0,Yes
+C1100,Priya,Bengaluru,1,Yes,No,Month-to-month,Credit card,34.9,1,Yes
